@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ - LensaVista</title>
+
+  <link rel="stylesheet" href="stylekamera.css">
+
+  <style>
+    /* CSS Umum untuk Latar Belakang dan Font */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f0f0;
+      padding-top: 0;
+      /* Penting untuk menghilangkan padding body yang menumpuk */
+    }
+
+    /* Kotak FAQ Wrapper */
+    .faq-wrapper {
+      max-width: 900px;
+      margin: 4rem auto;
+      /* Jarak dari header */
+      padding: 0 20px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #1a1a1a;
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+    }
+
+    /* Kotak FAQ */
+    .faq {
+      background-color: #ffffff;
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      margin: 15px 0;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+      transition: box-shadow 0.3s ease;
+    }
+
+    .faq:hover {
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .pertanyaan {
+      font-weight: 600;
+      cursor: pointer;
+      background-color: #fff;
+      color: #000;
+      padding: 15px 20px;
+      border-radius: 8px;
+      border-bottom: 1px solid #e0e0e0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .pertanyaan:hover {
+      background-color: #fafafa;
+    }
+
+    .jawaban {
+      display: none;
+      padding: 15px 20px;
+      margin-top: 0;
+      background-color: #f8f8f8;
+      border-top: 1px solid #e0e0e0;
+      line-height: 1.7;
+      color: #333;
+      border-radius: 0 0 8px 8px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="top-container">
+    <header>
+      <h1>LensaVista</h1>
+      <p>Menjual Kamera Di Daerah Semarang</p>
+    </header>
+
+    <nav>
+      <a href="LensaVista.html">Beranda</a>
+      <a href="LensaVista.html#produk">Produk</a>
+      <a href="LensaVista.html#promo">Promo</a>
+      <a href="faqtokokamera.html" class="active">FAQ</a> <a href="LensaVista.html#kontak">Kontak</a>
+    </nav>
+  </div>
+
+  <main class="faq-wrapper">
+    <h2>Pertanyaan Umum (FAQ) - LensaVista</h2>
+
+    <div class="faq">
+      <div class="pertanyaan" onclick="tampilJawaban(1)">
+        1. Apa itu LensaVista?
+        <span>+</span>
+      </div>
+      <div class="jawaban" id="jawaban1">
+        LensaVista adalah platform terpercaya yang menyediakan berbagai kebutuhan fotografi Anda, termasuk kamera,
+        lensa, dan aksesoris dari merek ternama. Kami melayani pelanggan di daerah Semarang dan sekitarnya.
+      </div>
+    </div>
+
+    <div class="faq">
+      <div class="pertanyaan" onclick="tampilJawaban(2)">
+        2. Apakah produk yang dijual LensaVista bergaransi resmi?
+        <span>+</span>
+      </div>
+      <div class="jawaban" id="jawaban2">
+        Ya, semua kamera dan lensa yang kami jual adalah produk baru bergaransi resmi dari distributor/importir resmi di
+        Indonesia (misalnya Sony Indonesia, Datascrip, atau Erafone), kecuali disebutkan lain (misalnya produk
+        bekas/bekas pakai).
+      </div>
+    </div>
+
+    <div class="faq">
+      <div class="pertanyaan" onclick="tampilJawaban(3)">
+        3. Bisakah saya membeli secara langsung (offline)?
+        <span>+</span>
+      </div>
+      <div class="jawaban" id="jawaban3">
+        Tentu. Anda dapat mengunjungi toko fisik kami yang berlokasi di Semarang. Untuk pembelian online, kami melayani
+        melalui website resmi, WhatsApp, dan marketplace mitra kami.
+      </div>
+    </div>
+
+    <div class="faq">
+      <div class="pertanyaan" onclick="tampilJawaban(4)">
+        4. Berapa lama estimasi waktu pengiriman ke luar kota Semarang?
+        <span>+</span>
+      </div>
+      <div class="jawaban" id="jawaban4">
+        Untuk pengiriman ke luar kota, waktu estimasi bervariasi tergantung lokasi dan kurir yang dipilih, umumnya
+        berkisar 2-5 hari kerja. Kami selalu memastikan pengemasan produk dilakukan dengan aman (menggunakan asuransi
+        dan *packing* kayu untuk produk berharga).
+      </div>
+    </div>
+
+    <div class="faq">
+      <div class="pertanyaan" onclick="tampilJawaban(5)">
+        5. Apakah LensaVista menerima perbaikan (service) kamera?
+        <span>+</span>
+      </div>
+      <div class="jawaban" id="jawaban5">
+        Kami adalah distributor/reseller, bukan pusat layanan (service center) resmi. Jika produk Anda bergaransi, kami
+        akan membantu mengarahkan Anda ke *service center* resmi dari *brand* terkait (misalnya Sony Service Center).
+      </div>
+    </div>
+
+  </main>
+
+  <div class="kontak" id="kontak">
+    <h2>Ada Pertanyaan Lebih Lanjut?</h2>
+    <p>Hubungi kami untuk informasi lebih detail atau konsultasi produk</p>
+    <p>📧 Email: lensavista@gmail.com</p>
+    <p>📱 Telepon: +62 888-9999-4000</p>
+    <button class="contact-btn">Hubungi Sekarang</button>
+  </div>
+
+  <footer>
+    &copy; 2025 LensaVista. Semua Hak Dilindungi
+  </footer>
+
+  <script>
+    // Fungsi untuk menampilkan/menyembunyikan jawaban (Akordeon)
+    function tampilJawaban(no) {
+      var jawaban = document.getElementById("jawaban" + no);
+      var pertanyaan = jawaban.previousElementSibling;
+
+      if (jawaban.style.display === "none" || jawaban.style.display === "") {
+        // Menutup semua jawaban yang sedang terbuka
+        var allJawaban = document.querySelectorAll(".jawaban");
+        allJawaban.forEach(function (item) {
+          if (item.id !== "jawaban" + no && item.style.display === "block") {
+            item.style.display = "none";
+            item.previousElementSibling.querySelector('span').textContent = '+';
+          }
+        });
+
+        // Membuka jawaban yang diklik
+        jawaban.style.display = "block";
+        pertanyaan.querySelector('span').textContent = '–';
+      } else {
+        // Menutup jawaban
+        jawaban.style.display = "none";
+        pertanyaan.querySelector('span').textContent = '+';
+      }
+    }
+
+    // Memastikan semua jawaban tersembunyi saat halaman dimuat
+    document.addEventListener('DOMContentLoaded', function () {
+      var allJawaban = document.querySelectorAll(".jawaban");
+      allJawaban.forEach(function (item) {
+        item.style.display = "none";
+      });
+
+      // Script untuk Header scroll effect (diambil dari halaman produk)
+      window.addEventListener('scroll', function () {
+        const header = document.querySelector('.top-container');
+        if (window.scrollY > 50) {
+          header.classList.add('scrolled-header');
+        } else {
+          header.classList.remove('scrolled-header');
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

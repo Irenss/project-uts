@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LensaVista</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="top-container">
+        <header>
+            <h1>LensaVista</h1>
+            <p>Menjual Kamera Di Daerah Semarang</p>
+        </header>
+
+        <nav>
+            <a href="#">Beranda</a>
+            <a href="#produk">Produk</a>
+            <a href="#promo">Promo</a>
+            <a href="faqtokokamera.html">FAQ</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+    </div>
+
+    <div class="main-wrapper">
+        <div class="container">
+            <div class="sidebar" id="promo">
+                <h2>LensaVista - Perspektif Baru dalam Dunia Fotografi</h2>
+                <p>LensaVista merupakan platform terpercaya yang menyediakan segala kebutuhan fotografi Anda. Kami
+                    menawarkan beragam kamera, lensa, dan aksesoris berkualitas tinggi dari merek-merek ternama dengan
+                    harga yang bersaing. Berbekal pengalaman bertahun-tahun, kami berkomitmen menjadi mitra andal Anda,
+                    baik Anda seorang pemula maupun fotografer profesional. Jelajahi koleksi kami untuk menemukan
+                    peralatan sempurna guna mengabadikan setiap momen berharga.</p>
+                <p>LensaVista - Tangkap Dunia dari Sudut Pandang Anda.</p>
+            </div>
+
+            <div class="content">
+                <div class="promo-section">
+                    <h3>🎉 PROMO BULAN INI</h3>
+                    <ul>
+                        <li>Promo Bundling Package ⭐ (PALING LARIS)
+                            <br>
+                            "Paket Lengkap Fotografer Pemula"
+                            <br>
+                            Kamera + Lensa + Tas + Memory Card + Tripod <br>
+                            Hemat hingga Rp 3.000.000 <br>
+                            Cocok untuk pemula yang baru mulai <br>
+                        </li>
+                        <li>Promo Trade-In Spesial
+                            <br>
+                            "Tukar Tambah Kamera Lama, Dapat Harga Terbaik!"
+                            <br>
+                            Trade-in + Bonus voucher Rp 500.000 <br>
+                            Berlaku untuk upgrade ke model terbaru
+                        </li>
+                        <li>Promo Cicilan 0%
+                            <br>
+                            "Wujudkan Impian Fotografi Tanpa Beban"
+                            <br>
+                            Cicilan 12 bulan tanpa bunga <br>
+                            Tanpa kartu kredit, bisa pakai Kredivo/Akulaku
+                        </li>
+                        <li>Promo Membership/Loyalty
+                            <br>
+                            "Member LensaVista Dapat Privilege Spesial"
+                            <br>
+                            Diskon 10% untuk semua produk <br>
+                            Gratis cleaning service 2x setahun <br>
+                            Early access untuk produk baru <br>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="content" style="flex: 1;" id="produk">
+                <h2>Produk Pilihan</h2>
+                <div class="catalog-container">
+                    <div class="product-card">
+                        <img src="asset/a6400.jpg" alt="a6400">
+                        <h3>A6400</h3>
+                        <a href="a6400.html"><button>Detail Barang</button></a>
+                    </div>
+                    <div class="product-card">
+                        <img src="asset/a6700.jpg" alt="a6700">
+                        <h3>A6700</h3>
+                        <a href="a6700.html"><button>Detail Barang</button></a>
+                    </div>
+                    <div class="product-card">
+                        <img src="asset/zve10.jpg" alt="zve10">
+                        <h3>ZVE10</h3>
+                        <a href="zve10.html"><button>Detail Barang</button></a>
+                    </div>
+                    <div class="product-card">
+                        <img src="asset/a7c.jpg" alt="a7c">
+                        <h3>A7C</h3>
+                        <a href="a7c.html"><button>Detail Barang</button></a>
+                    </div>
+                    <div class="product-card">
+                        <img src="asset/a7r.webp" alt="a7cr">
+                        <h3>A7CR</h3>
+                        <a href="a7cr.html"><button>Detail Barang</button></a>
+                    </div>
+                    <div class="product-card">
+                        <img src="asset/fx2.webp" alt="fx2">
+                        <h3>FX2</h3>
+                        <a href="fx2.html"><button>Detail Barang</button></a>
+                    </div>
+                    <div class="product-card">
+                        <img src="asset/fx6.png" alt="fx6">
+                        <h3>FX6</h3>
+                        <a href="fx6.html"><button>Detail Barang</button></a>
+                    </div>
+                    <div class="product-card">
+                        <img src="asset/lensa1.webp" alt="105GM">
+                        <h3>Lensa</h3>
+                        <a href="lensa.html"><button>Detail Barang</button></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="kontak" id="kontak">
+        <h2>Kontak Kami</h2>
+        <p>📧 Email: lensavista@gmail.com</p>
+        <p>📱 Telepon: +62 888-9999-4000</p>
+    </div>
+
+    <footer>
+        &copy; 2025 LensaVista. Semua Hak Dilindungi
+    </footer>
+
+    <script>
+        window.addEventListener('scroll', function () {
+            const header = document.querySelector('.top-container');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled-header');
+            } else {
+                header.classList.remove('scrolled-header');
+            }
+        });
+    </script>
+</body>
+
+</html>
